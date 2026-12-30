@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "babyhorror",
+  "version": "${version}",
+  "name": "Baby Horror",
+  "description": "A deep psychological horror mod with a baby entity, 4 growth stages, and multiple endings.",
+  "authors": ["You"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/babyhorror/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.babyhorror.BabyHorrorMod"],
+    "client": ["com.example.babyhorror.client.BabyHorrorClient"]
+  },
+  "mixins": ["babyhorror.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "~1.21.11",
+    "fabric-api": ">=0.111.0"
+  }
+}

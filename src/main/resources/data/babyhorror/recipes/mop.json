@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [" S ", " S ", "WWW"],
+  "key": {
+    "S": "minecraft:string",
+    "W": "minecraft:oak_planks"
+  },
+  "result": {"item": "babyhorror:mop", "count": 1}
+}

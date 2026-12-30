@@ -1,0 +1,20 @@
+{
+  "baby_cry": {
+    "sounds": [
+      {
+        "name": "babyhorror:baby_cry",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitle.babyhorror.baby_cry"
+  },
+  "bone_cracks": {
+    "sounds": [
+      {
+        "name": "babyhorror:bone_cracks",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitle.babyhorror.bone_cracks"
+  }
+}
